@@ -1,1 +1,1 @@
-Open index.html locally. Publish all files to GitHub Pages. Review reflections and confirm module order. Review original assignments for privacy before public upload. Module 1 appendix was not present in supplied submission. Career materials are public excerpts, not original files. Research report contains inconsistent projector preference percentages; website uses 11/15 (73.3%). Test published site in a private browser.
+
